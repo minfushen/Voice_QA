@@ -1,0 +1,28 @@
+# Python AI 服务依赖
+
+# Web 框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# AI 相关
+langchain==0.1.0
+langchain-google-genai==0.0.6
+openai==1.10.0
+
+# 数据处理
+pydantic==2.5.3
+python-multipart==0.0.6
+
+# 异步任务
+celery==5.3.6
+redis==5.0.1
+
+# HTTP 客户端
+httpx==0.26.0
+
+# 语音处理（可选）
+# speechrecognition==3.10.1
+
+# 测试
+pytest==7.4.4
+pytest-asyncio==0.23.3

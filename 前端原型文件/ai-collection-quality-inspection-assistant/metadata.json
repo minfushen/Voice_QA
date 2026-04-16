@@ -1,0 +1,7 @@
+{
+  "name": "AI Collection Quality Inspection Assistant",
+  "description": "An AI-powered POC tool for financial collection quality control, featuring automated speech recognition, speaker separation, emotion detection, and LLM-driven compliance reporting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

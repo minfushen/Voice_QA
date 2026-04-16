@@ -1,0 +1,33 @@
+# Dependencies & build
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/target/
+*.class
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Large local archives (keep source in repo only)
+*.zip
